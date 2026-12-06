@@ -2,7 +2,7 @@ Submission Header: Problem 4 - AI Voice Agent Safety & Invariant Verification
 Candidate Name: Divit Singhania
 Institution & Roll Identifier: VIT Bhopal University | 23BAI10721
 GitHub Repository Link: https://github.com/DSinghania13/Yubi-Challenge
-Target Commit Hash: [Exact 7-to-40 character SHA]
+Target Commit Hash: e09be11523e96be3268791975f7d9ac2814d7e2f
 
 ## 1. Problem Definition
 Autonomous AI voice agents handling 100,000 daily calls risk leaking sensitive user data, skipping mandatory regulatory disclosures or identity verification, and making unauthorized financial commitments[span_1](start_span)[span_1](end_span). The system must continuously audit call sessions against safety policies and state invariants with low latency, while generalizing to unseen and adversarial inputs without brittle static lookup tables[span_2](start_span)[span_2](end_span)[span_3](start_span)[span_3](end_span).
